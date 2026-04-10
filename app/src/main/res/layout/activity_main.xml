@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dollar"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="Convert Currency Rate"
+        android:textColor="#FAFFFFFF"
+        android:textSize="45sp"
+        android:textStyle="bold|italic" />
+
+    <EditText
+        android:id="@+id/txtAmount"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@android:drawable/alert_dark_frame"
+        android:backgroundTint="#120101"
+        android:ems="10"
+        android:hint="Enter Amount"
+        android:inputType="number|numberDecimal"
+        android:text="Enter Amount"
+        android:textColor="#F5FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnPKR"
+        android:layout_width="200dp"
+        android:layout_height="79dp"
+        android:backgroundTint="#1A1818"
+        android:text=" PKR to USD"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnPKR"
+        android:layout_width="200dp"
+        android:layout_height="79dp"
+        android:backgroundTint="#1A1818"
+        android:text=" USD to PKR"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textViewResult"
+        android:layout_width="400dp"
+        android:layout_height="119dp"
+        android:layout_marginTop="60dp"
+        android:background="@android:drawable/alert_dark_frame"
+        android:gravity="center"
+        android:text="0"
+        android:textColor="#F7FFFFFF"
+        android:textColorLink="#FAFFFFFF"
+        android:textSize="34sp" />
+
+</LinearLayout>
